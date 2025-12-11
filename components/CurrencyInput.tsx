@@ -24,7 +24,7 @@ const CurrencyInput: React.FC<CurrencyInputProps> = ({
   const currentCurrency = currencies.find(c => c.code === selectedCurrency);
 
   return (
-    <div className="bg-zinc-900 p-4 rounded-none border-l-4 border-l-[#FFE600] border-y border-r border-zinc-800 shadow-sm focus-within:ring-1 focus-within:ring-[#FFE600] transition-all">
+    <div className="bg-zinc-900 p-4 rounded-none border-l-4 border-l-[#10B981] border-y border-r border-zinc-800 shadow-sm focus-within:ring-1 focus-within:ring-[#10B981] transition-all">
       <label className="block text-xs font-bold text-zinc-400 uppercase tracking-wider mb-1">
         {label}
       </label>
@@ -57,7 +57,7 @@ const CurrencyInput: React.FC<CurrencyInputProps> = ({
           <div className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-white px-3 py-2 rounded-md transition-colors border border-zinc-700">
             <span className="text-xl">{currentCurrency?.flag}</span>
             <span className="font-semibold">{selectedCurrency}</span>
-            <ChevronDown size={16} className="text-[#FFE600]" />
+            <ChevronDown size={16} className="text-[#10B981]" />
           </div>
         </div>
       </div>

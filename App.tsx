@@ -55,7 +55,7 @@ function App() {
           </div>
           <div className="flex items-center gap-4 text-sm font-medium text-zinc-400">
             <span className="flex items-center gap-2 px-3 py-1 bg-zinc-800 rounded-sm border border-zinc-700">
-               <TrendingUp size={14} className="text-[#FFE600]" /> Live Market Data
+               <TrendingUp size={14} className="text-[#10B981]" /> Live Market Data
             </span>
           </div>
         </div>
@@ -67,14 +67,14 @@ function App() {
         <div className="text-center mb-12 space-y-4 max-w-2xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
             Building a better <br/>
-            <span className="text-[#FFE600]">financial world.</span>
+            <span className="text-[#10B981]">financial future.</span>
           </h2>
           <p className="text-zinc-400 text-lg">
             Access real-time currency conversion rates and market insights powered by advanced AI.
           </p>
         </div>
 
-        <div className="w-full max-w-3xl bg-zinc-900 rounded-none border-t-4 border-t-[#FFE600] border-x border-b border-zinc-800 p-6 sm:p-10 space-y-8 shadow-2xl shadow-black">
+        <div className="w-full max-w-3xl bg-zinc-900 rounded-none border-t-4 border-t-[#10B981] border-x border-b border-zinc-800 p-6 sm:p-10 space-y-8 shadow-2xl shadow-black">
           
           <div className="flex flex-col sm:flex-row items-center gap-4 relative">
             
@@ -94,10 +94,10 @@ function App() {
             <div className="z-10 -my-2 sm:my-0">
               <button
                 onClick={handleSwap}
-                className="bg-zinc-800 p-3 rounded-full border border-zinc-700 hover:border-[#FFE600] hover:text-[#FFE600] transition-all hover:rotate-180 duration-300 group"
+                className="bg-zinc-800 p-3 rounded-full border border-zinc-700 hover:border-[#10B981] hover:text-[#10B981] transition-all hover:rotate-180 duration-300 group"
                 aria-label="Swap currencies"
               >
-                <ArrowRightLeft size={20} className="text-zinc-400 group-hover:text-[#FFE600]" />
+                <ArrowRightLeft size={20} className="text-zinc-400 group-hover:text-[#10B981]" />
               </button>
             </div>
 
@@ -118,7 +118,7 @@ function App() {
           <button
             onClick={handleConvert}
             disabled={loading}
-            className="w-full py-4 px-6 bg-[#FFE600] hover:bg-[#E6CF00] active:bg-[#CCB800] disabled:opacity-70 disabled:cursor-not-allowed text-black font-bold text-lg rounded-sm transition-all flex items-center justify-center gap-2 group"
+            className="w-full py-4 px-6 bg-[#10B981] hover:bg-[#059669] active:bg-[#047857] disabled:opacity-70 disabled:cursor-not-allowed text-white font-bold text-lg rounded-sm transition-all flex items-center justify-center gap-2 group"
           >
             {loading ? 'Processing...' : 'Calculate Conversion'}
             {!loading && <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />}
@@ -133,9 +133,9 @@ function App() {
 
         <div className="mt-12 flex flex-col items-center gap-2">
             <p className="text-xs text-zinc-500 max-w-lg text-center">
-            The data presented is for informational purposes only. EY does not guarantee the accuracy of exchange rates provided by third-party AI services.
+            The data presented is for informational purposes only. We do not guarantee the accuracy of exchange rates provided by third-party AI services.
             </p>
-            <div className="h-1 w-20 bg-[#FFE600] mt-4"></div>
+            <div className="h-1 w-20 bg-[#10B981] mt-4"></div>
         </div>
 
       </main>
