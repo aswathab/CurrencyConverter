@@ -1,0 +1,5 @@
+{
+  "name": "EY Currency Calculator",
+  "description": "Professional currency conversion tool powered by Gemini 2.5 Flash, featuring real-time market data.",
+  "requestFramePermissions": []
+}
